@@ -349,3 +349,53 @@ h2 {
     max-height: 220px;
   }
 }
+
+
+
+
+
+/* ================= 底部署名与品牌页脚 ================= */
+.site-footer {
+  margin-top: 64px;
+  padding: 28px 24px;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  text-align: center;
+}
+
+.footer-content {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-brand {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  letter-spacing: 0.3px;
+}
+
+.footer-credit {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.footer-credit a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.footer-credit a:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+.footer-credit .divider {
+  margin: 0 8px;
+  color: var(--border-color);
+}
