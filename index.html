@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My IELTS Prep Hub | 个人雅思备考工作台</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 顶部固定导航栏 -->
+  <header class="navbar">
+    <div class="logo">IELTS <span>Workspace</span></div>
+    <nav class="nav-links">
+      <button class="nav-btn active" data-target="dashboard">备考概览</button>
+      <button class="nav-btn" data-target="recent">最近考题</button>
+      <button class="nav-btn" data-target="forecast">季度预测</button>
+      <button class="nav-btn" data-target="booking">预约老师</button>
+    </nav>
+    <div class="exam-countdown" id="countdown">距首考还有: <strong>45</strong> 天</div>
+  </header>
+
+  <!-- 主内容区 -->
+  <main class="container">
+    <!-- 1. 首页仪表盘 -->
+    <section id="dashboard" class="view active">
+      <div class="hero-card">
+        <div class="hero-text">
+          <h1>Keep Calm & Target Band 7.5</h1>
+          <p>今日任务：完成 1 篇 Task 2 大作文审题 + 3 个 Part 2 口语话题串题。</p>
+          <button class="primary-btn" onclick="switchTab('forecast')">开始今日刷题</button>
+        </div>
+        <img src="images/hero-banner.jpg" alt="Study Desk" class="hero-img">
+      </div>
+    </section>
+
+    <!-- 2. 最近考题机经 -->
+    <section id="recent" class="view">
+      <div class="section-header">
+        <h2>最近考题回忆</h2>
+        <div class="filter-bar" id="recent-filters"></div>
+      </div>
+      <div class="card-grid" id="recent-list"></div>
+    </section>
+
+    <!-- 3. 预测考题 -->
+    <section id="forecast" class="view">
+      <h2>本季高频预测题库</h2>
+      <div class="card-grid" id="forecast-list"></div>
+    </section>
+
+    <!-- 4. 预约老师 -->
+    <section id="booking" class="view">
+      <h2>1对1 模考与批改预约</h2>
+      <div class="tutor-grid" id="tutor-list"></div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
