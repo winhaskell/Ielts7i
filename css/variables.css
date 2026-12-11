@@ -1,0 +1,40 @@
+:root {
+  /* 品牌与语义色彩 - 雅思英伦学术风 */
+  --color-primary: #1e3a8a;       /* 深海蓝：稳重、专注 */
+  --color-primary-hover: #172554;
+  --color-accent: #dc2626;        /* 雅思红：用于倒计时、重点标签 */
+  --color-accent-soft: #fef2f2;
+  
+  /* 科目专属色标（用于考题卡片角标） */
+  --tag-listening: #0284c7;
+  --tag-reading: #059669;
+  --tag-writing: #d97706;
+  --tag-speaking: #7c3aed;
+
+  /* 中性背景与文字层级 */
+  --bg-body: #f8fafc;             /* 护眼暖灰白背景 */
+  --bg-surface: #ffffff;          /* 卡片纯白表面 */
+  --bg-subtle: #f1f5f9;           /* 次级容器背景 */
+  
+  --text-main: #0f172a;           /* 主标题深炭色 */
+  --text-muted: #475569;          /* 正文与副标题 */
+  --text-light: #94a3b8;          /* 辅助说明/日期 */
+
+  /* 边框与阴影 */
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+  --shadow-hover: 0 12px 24px -6px rgba(30, 58, 138, 0.14);
+
+  /* 排版与尺寸 */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --container-max: 1180px;
+  --navbar-height: 68px;
+
+  /* 动效曲线 */
+  --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
